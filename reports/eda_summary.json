@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "n_customers": 7043,
+    "n_features": 19,
+    "churn_rate_pct": 26.54,
+    "missing_counts": {
+      "TotalCharges": 11
+    },
+    "target_pct": {
+      "0": 73.5,
+      "1": 26.5
+    },
+    "median_tenure_months": 29.0,
+    "median_monthly_charges": 70.35,
+    "avg_monthly_charges_churned": 74.44133226324237,
+    "avg_monthly_charges_retained": 61.26512369540008
+  },
+  "figures": {
+    "churn_balance": "reports/figures/churn_balance.png",
+    "churn_by_contract": "reports/figures/churn_by_contract.png",
+    "tenure_by_churn": "reports/figures/tenure_by_churn.png",
+    "charges_by_churn": "reports/figures/charges_by_churn.png",
+    "churn_by_internet": "reports/figures/churn_by_internet.png"
+  }
+}

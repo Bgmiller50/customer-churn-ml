@@ -1,0 +1,219 @@
+{
+  "top_features": [
+    {
+      "abs_coefficient": 1.1235888074250133,
+      "feature": "num__tenure"
+    },
+    {
+      "abs_coefficient": 0.7812566697483592,
+      "feature": "cat__Contract_Two year"
+    },
+    {
+      "abs_coefficient": 0.7053364815550609,
+      "feature": "cat__InternetService_Fiber optic"
+    },
+    {
+      "abs_coefficient": 0.6635813703899349,
+      "feature": "num__MonthlyCharges"
+    },
+    {
+      "abs_coefficient": 0.6633988113478608,
+      "feature": "cat__Contract_Month-to-month"
+    },
+    {
+      "abs_coefficient": 0.6210094851784259,
+      "feature": "cat__InternetService_DSL"
+    },
+    {
+      "abs_coefficient": 0.4572105464813332,
+      "feature": "num__TotalCharges"
+    },
+    {
+      "abs_coefficient": 0.27497839252640016,
+      "feature": "cat__StreamingMovies_Yes"
+    },
+    {
+      "abs_coefficient": 0.2745684732157549,
+      "feature": "cat__StreamingTV_No internet service"
+    },
+    {
+      "abs_coefficient": 0.2745684732157549,
+      "feature": "cat__TechSupport_No internet service"
+    },
+    {
+      "abs_coefficient": 0.2745684732157549,
+      "feature": "cat__DeviceProtection_No internet service"
+    },
+    {
+      "abs_coefficient": 0.2745684732157549,
+      "feature": "cat__StreamingMovies_No internet service"
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.1,
+      "sensitivity": 0.989,
+      "specificity": 0.308,
+      "precision": 0.341,
+      "tp": 370,
+      "fp": 716,
+      "tn": 319,
+      "fn": 4
+    },
+    {
+      "threshold": 0.15,
+      "sensitivity": 0.976,
+      "specificity": 0.393,
+      "precision": 0.368,
+      "tp": 365,
+      "fp": 628,
+      "tn": 407,
+      "fn": 9
+    },
+    {
+      "threshold": 0.2,
+      "sensitivity": 0.963,
+      "specificity": 0.453,
+      "precision": 0.389,
+      "tp": 360,
+      "fp": 566,
+      "tn": 469,
+      "fn": 14
+    },
+    {
+      "threshold": 0.25,
+      "sensitivity": 0.939,
+      "specificity": 0.507,
+      "precision": 0.408,
+      "tp": 351,
+      "fp": 510,
+      "tn": 525,
+      "fn": 23
+    },
+    {
+      "threshold": 0.3,
+      "sensitivity": 0.928,
+      "specificity": 0.554,
+      "precision": 0.429,
+      "tp": 347,
+      "fp": 462,
+      "tn": 573,
+      "fn": 27
+    },
+    {
+      "threshold": 0.35,
+      "sensitivity": 0.906,
+      "specificity": 0.596,
+      "precision": 0.448,
+      "tp": 339,
+      "fp": 418,
+      "tn": 617,
+      "fn": 35
+    },
+    {
+      "threshold": 0.4,
+      "sensitivity": 0.866,
+      "specificity": 0.642,
+      "precision": 0.466,
+      "tp": 324,
+      "fp": 371,
+      "tn": 664,
+      "fn": 50
+    },
+    {
+      "threshold": 0.45,
+      "sensitivity": 0.837,
+      "specificity": 0.676,
+      "precision": 0.483,
+      "tp": 313,
+      "fp": 335,
+      "tn": 700,
+      "fn": 61
+    },
+    {
+      "threshold": 0.5,
+      "sensitivity": 0.783,
+      "specificity": 0.722,
+      "precision": 0.504,
+      "tp": 293,
+      "fp": 288,
+      "tn": 747,
+      "fn": 81
+    },
+    {
+      "threshold": 0.55,
+      "sensitivity": 0.751,
+      "specificity": 0.754,
+      "precision": 0.524,
+      "tp": 281,
+      "fp": 255,
+      "tn": 780,
+      "fn": 93
+    },
+    {
+      "threshold": 0.6,
+      "sensitivity": 0.706,
+      "specificity": 0.783,
+      "precision": 0.54,
+      "tp": 264,
+      "fp": 225,
+      "tn": 810,
+      "fn": 110
+    },
+    {
+      "threshold": 0.65,
+      "sensitivity": 0.666,
+      "specificity": 0.816,
+      "precision": 0.567,
+      "tp": 249,
+      "fp": 190,
+      "tn": 845,
+      "fn": 125
+    },
+    {
+      "threshold": 0.7,
+      "sensitivity": 0.602,
+      "specificity": 0.857,
+      "precision": 0.603,
+      "tp": 225,
+      "fp": 148,
+      "tn": 887,
+      "fn": 149
+    },
+    {
+      "threshold": 0.75,
+      "sensitivity": 0.508,
+      "specificity": 0.904,
+      "precision": 0.657,
+      "tp": 190,
+      "fp": 99,
+      "tn": 936,
+      "fn": 184
+    },
+    {
+      "threshold": 0.8,
+      "sensitivity": 0.401,
+      "specificity": 0.94,
+      "precision": 0.708,
+      "tp": 150,
+      "fp": 62,
+      "tn": 973,
+      "fn": 224
+    },
+    {
+      "threshold": 0.85,
+      "sensitivity": 0.233,
+      "specificity": 0.97,
+      "precision": 0.737,
+      "tp": 87,
+      "fp": 31,
+      "tn": 1004,
+      "fn": 287
+    }
+  ],
+  "figures": {
+    "feature_importance": "reports/figures/feature_importance.png",
+    "threshold_sensitivity": "reports/figures/threshold_sensitivity.png",
+    "shap_summary": "reports/figures/shap_summary.png"
+  }
+}

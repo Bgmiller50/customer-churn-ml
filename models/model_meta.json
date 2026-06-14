@@ -1,0 +1,44 @@
+{
+  "best_model": "logistic_regression",
+  "best_roc_auc": 0.8412978893797307,
+  "cv_roc_auc_mean": 0.8453111496728049,
+  "cv_roc_auc_std": 0.014061571178501106,
+  "model_comparison": {
+    "logistic_regression": {
+      "roc_auc": 0.8412978893797307,
+      "cv_roc_auc_mean": 0.8453111496728049,
+      "cv_roc_auc_std": 0.014061571178501106
+    },
+    "random_forest": {
+      "roc_auc": 0.8214265416311453,
+      "cv_roc_auc_mean": 0.8246545047679605,
+      "cv_roc_auc_std": 0.013295218412406561
+    }
+  },
+  "n_train": 5634,
+  "n_test": 1409,
+  "churn_rate_train": 0.2653532126375577,
+  "feature_columns": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "random_state": 42,
+  "test_size": 0.2
+}

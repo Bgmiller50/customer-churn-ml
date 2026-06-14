@@ -1,0 +1,90 @@
+{
+  "queries": {
+    "01_churn_by_contract.sql": [
+      {
+        "Contract": "Month-to-month",
+        "customers": 1065,
+        "churn_rate_pct": 41.5,
+        "avg_monthly_charges": 65.59,
+        "monthly_revenue_lost": 32053.35
+      },
+      {
+        "Contract": "One year",
+        "customers": 423,
+        "churn_rate_pct": 10.64,
+        "avg_monthly_charges": 65.05,
+        "monthly_revenue_lost": 3857.0
+      },
+      {
+        "Contract": "Two year",
+        "customers": 512,
+        "churn_rate_pct": 2.54,
+        "avg_monthly_charges": 60.83,
+        "monthly_revenue_lost": 973.3
+      }
+    ],
+    "02_churn_by_tenure.sql": [
+      {
+        "tenure_bucket": "0-12 months",
+        "customers": 628,
+        "churn_rate_pct": 45.86,
+        "avg_monthly_charges": 54.93
+      },
+      {
+        "tenure_bucket": "13-24 months",
+        "customers": 286,
+        "churn_rate_pct": 24.13,
+        "avg_monthly_charges": 60.14
+      },
+      {
+        "tenure_bucket": "25-48 months",
+        "customers": 450,
+        "churn_rate_pct": 19.11,
+        "avg_monthly_charges": 65.56
+      },
+      {
+        "tenure_bucket": "49+ months",
+        "customers": 636,
+        "churn_rate_pct": 8.96,
+        "avg_monthly_charges": 74.39
+      }
+    ],
+    "03_churn_by_payment.sql": [
+      {
+        "PaymentMethod": "Electronic check",
+        "PaperlessBilling": "Yes",
+        "customers": 459,
+        "churn_rate_pct": 49.89,
+        "avg_tenure_months": 25.1
+      },
+      {
+        "PaymentMethod": "Mailed check",
+        "PaperlessBilling": "Yes",
+        "customers": 200,
+        "churn_rate_pct": 25.5,
+        "avg_tenure_months": 20.8
+      },
+      {
+        "PaymentMethod": "Bank transfer (automatic)",
+        "PaperlessBilling": "Yes",
+        "customers": 247,
+        "churn_rate_pct": 20.65,
+        "avg_tenure_months": 44.3
+      },
+      {
+        "PaymentMethod": "Credit card (automatic)",
+        "PaperlessBilling": "Yes",
+        "customers": 249,
+        "churn_rate_pct": 18.47,
+        "avg_tenure_months": 44.0
+      },
+      {
+        "PaymentMethod": "Mailed check",
+        "PaperlessBilling": "No",
+        "customers": 271,
+        "churn_rate_pct": 11.81,
+        "avg_tenure_months": 21.6
+      }
+    ]
+  }
+}
