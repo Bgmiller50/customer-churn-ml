@@ -81,7 +81,7 @@ Tests run automatically on every push and pull request via [GitHub Actions](.git
 |---------|-------|
 | [heart-disease-ml](https://github.com/Bgmiller50/heart-disease-ml) | Clinical ML · small cohort |
 | [hospital-readmission-ml](https://github.com/Bgmiller50/hospital-readmission-ml) | Healthcare ops · 101K rows · SQL |
-| [bike-demand-forecasting](https://github.com/Bgmiller50/bike-demand-forecasting) | Demand forecasting |
+| [bike-demand-forecasting](https://github.com/Bgmiller50/bike-demand-forecasting) | Daily demand forecasting with chronological validation (test R² 0.717) |
 
 ---
 
