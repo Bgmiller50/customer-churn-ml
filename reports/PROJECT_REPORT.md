@@ -24,7 +24,7 @@ Churn directly impacts recurring revenue. Proactive retention campaigns need:
 ### Success criteria
 | Criterion | Target | Outcome |
 |-----------|--------|---------|
-| Discrimination (ROC-AUC) | > 0.80 | ✅ ~0.85 |
+| Discrimination (ROC-AUC) | > 0.80 | ✅ 0.841 test (CV 0.845) |
 | Segment SQL analytics | 3+ queries | ✅ 3 queries |
 | Interpretability | SHAP + importance | ✅ Both |
 | Reproducibility | `make pipeline` | ✅ |
