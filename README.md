@@ -1,8 +1,10 @@
 # Customer Churn Prediction
 
-[![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)]()
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E)]()
-[![SHAP](https://img.shields.io/badge/SHAP-interpretability-purple)]()
+[![CI](https://github.com/Bgmiller50/customer-churn-ml/actions/workflows/ci.yml/badge.svg)](https://github.com/Bgmiller50/customer-churn-ml/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E)](https://scikit-learn.org/)
+[![SHAP](https://img.shields.io/badge/SHAP-interpretability-purple)](https://shap.readthedocs.io/)
 
 > End-to-end churn analytics: SQL segment analysis → ML classification → SHAP interpretability for retention strategy.
 
@@ -57,26 +59,29 @@ cd customer-churn-ml
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 make pipeline
+make test
 ```
+
+Tests run automatically on every push and pull request via [GitHub Actions](.github/workflows/ci.yml).
 
 ---
 
 ## Why this project
 
-- **Product analytics** — churn prediction mirrors SaaS/marketplace DS roles
+- **Product analytics** — churn prediction maps directly to SaaS and marketplace data science work
 - **SHAP interpretability** — explains *why* a customer is at risk
-- **SQL + ML** — same architecture as hospital readmission project
+- **SQL + ML** — DuckDB segment analytics feed the same pipeline as the model
 - **Business framing** — retention recommendations, not just model metrics
 
 ---
 
-## Portfolio context
+## More projects
 
 | Project | Focus |
 |---------|-------|
 | [heart-disease-ml](https://github.com/Bgmiller50/heart-disease-ml) | Clinical ML · small cohort |
 | [hospital-readmission-ml](https://github.com/Bgmiller50/hospital-readmission-ml) | Healthcare ops · 101K rows · SQL |
-| **customer-churn-ml** | Product analytics · SHAP · retention |
+| [bike-demand-forecasting](https://github.com/Bgmiller50/bike-demand-forecasting) | Demand forecasting |
 
 ---
 
